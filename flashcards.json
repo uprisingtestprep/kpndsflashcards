@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Rechtsgrundlagen der Kenntnisprüfung",
+  "back": "§ 3 Absatz 3 Bundesärzteordnung (BÄO) und § 37 Approbationsordnung für Ärzte (ÄApprO)."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Form der Kenntnisprüfung",
+  "back": "Mündlich-praktische staatliche Prüfung in deutscher Sprache vor einer Kommission, kein schriftlicher Test."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Teil 1 der Kenntnisprüfung",
+  "back": "Patientenvorstellung: Anamnese und Untersuchung eines Simulationspatienten, danach Bericht, etwa 60 Minuten."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Teil 2 der Kenntnisprüfung",
+  "back": "Prüfungsgespräch als Gruppenprüfung mit höchstens 4 Personen, 60 bis 90 Minuten je Person."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Prüfungsfächer",
+  "back": "Innere Medizin und Chirurgie (§ 37 Absatz 1 ÄApprO), ergänzend Notfallmedizin, Pharmakologie, Bildgebung, Strahlenschutz und Rechtsfragen."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Zusammensetzung der Kommission",
+  "back": "Drei approbierte Fachärzte, Vorsitz durch einen habilitierten Facharzt. Der Vorsitzende prüft selbst mit."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Bestehensmaßstab",
+  "back": "Bestanden, wenn die Leistung trotz Mängeln noch den Anforderungen genügt (§ 37 Absatz 6). Es gibt keine Prozentgrenze."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Bestandteile des Berichts",
+  "back": "Anamnese, Diagnose, Prognose, Behandlungsplan und Epikrise. Der Bericht wird mitbewertet."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Wiederholung der Kenntnisprüfung",
+  "back": "Nur als Ganzes und höchstens zweimal (§ 37 Absatz 7). Termine werden mindestens zweimal jährlich angeboten."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Ladungsfrist",
+  "back": "Spätestens 5 Kalendertage vor dem Termin (§ 37 Absatz 3)."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Prüfungsgebühr",
+  "back": "980 Euro laut Informationsblatt Stand 01.01.2026, auf Aufforderung des NiZzA vorab zu überweisen. Die Approbationsgebühr kommt hinzu."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Folge unentschuldigten Fehlens",
+  "back": "Die antragstellende Person trägt die Kosten der Prüfung."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Rolle des NiZzA",
+  "back": "Niedersächsischer Zweckverband zur Approbationserteilung in Hannover: führt das Approbationsverfahren und nimmt die Anmeldung entgegen."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Rolle der Ärztekammer Niedersachsen",
+  "back": "Mitwirkung bei Organisation und Durchführung der Prüfung, lädt zum Termin ein."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Terminvergabe",
+  "back": "Warteliste nach Anmeldereihenfolge, Wartezeit mehrere Monate, Wunschmonate ohne Gewähr."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Prüfungsort",
+  "back": "Hannover."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Kenntnisprüfung oder Gleichwertigkeitsprüfung",
+  "back": "Die Kenntnisprüfung folgt bei Drittstaatsabschlüssen mit wesentlichen Unterschieden. Die Entscheidung dafür ist nicht rückgängig zu machen."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Berufserlaubnis nach § 10 BÄO",
+  "back": "Befristete und eingeschränkte ärztliche Tätigkeit. Sie ist keine Approbation."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Fachsprachprüfung",
+  "back": "Eigene Hürde bei der Ärztekammer auf Niveau C1 Medizin, getrennt von der Kenntnisprüfung."
+ },
+ {
+  "domain": "verfahren_rechtsgrundlagen",
+  "front": "Nichtbestehen der Prüfung",
+  "back": "Bescheid, danach Wahl zwischen Wiederholung der ganzen Prüfung und Rücknahme des Antrags."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "SPIKES-Schema",
+  "back": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy und Summary. Struktur zum Überbringen schlechter Nachrichten."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "NURSE-Schema",
+  "back": "Naming, Understanding, Respecting, Supporting, Exploring. Es dient dem empathischen Umgang mit Gefühlen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Offene Frage",
+  "back": "Frage ohne vorgegebene Antwort, zum Beispiel: Was führt Sie zu uns? Sie lässt den Patienten frei erzählen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Suggestivfrage",
+  "back": "Frage, die die erwartete Antwort nahelegt, zum Beispiel: Sie haben doch keine Schmerzen, oder? Sie verfälscht die Anamnese."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Teile der Anamnese",
+  "back": "Hauptbeschwerde, aktuelle Anamnese, Vorgeschichte, Medikamente, Allergien, Familien-, Sozial- und Systemanamnese."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Packungsjahre",
+  "back": "Päckchen pro Tag mal Raucherjahre. 1,5 Päckchen über 20 Jahre ergeben 30 Packungsjahre."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "CAGE-Fragebogen",
+  "back": "Cut down, Annoyed, Guilty, Eye-opener. Vier Fragen zum Screening auf Alkoholabhängigkeit."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "B-Symptomatik",
+  "back": "Fieber ohne Infekt, Nachtschweiß und ungewollter Gewichtsverlust von mehr als zehn Prozent in sechs Monaten."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "SOCRATES",
+  "back": "Site, Onset, Character, Radiation, Associations, Time course, Exacerbating und Relieving factors, Severity. Schema der Schmerzanamnese."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "OPQRST",
+  "back": "Onset, Provocation, Quality, Region und Radiation, Severity, Time. Schema für akute Schmerzen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Kolikartiger Schmerz",
+  "back": "Wellenförmiger, krampfartiger Schmerz bei Hindernis in einem Hohlorgan, zum Beispiel bei Ileus oder Gallensteinen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Aufklärung nach § 630e BGB",
+  "back": "Mündlich, rechtzeitig und verständlich durch den Behandelnden, über Art, Umfang, Risiken, Erfolgsaussichten und Alternativen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Abschrift der Aufklärungsunterlagen",
+  "back": "Der Patient erhält Abschriften der unterzeichneten Unterlagen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Aufklärungsverzicht",
+  "back": "Möglich, wenn der Patient ausdrücklich und freiwillig verzichtet. Der Verzicht wird dokumentiert."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Mutmaßlicher Wille",
+  "back": "Maßstab bei Einwilligungsunfähigkeit ohne Verfügung, ermittelt aus früheren Äußerungen und Wertvorstellungen."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Einwilligungsfähigkeit Jugendlicher",
+  "back": "Entscheidend ist die Einsichts- und Urteilsfähigkeit, nicht eine feste Altersgrenze."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Einsatz von Dolmetschern",
+  "back": "Professionelle Dolmetscher bevorzugen. Kinder oder zufällige Besucher als Übersetzer vermeiden."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Auskunft an Angehörige",
+  "back": "Die Schweigepflicht gilt auch gegenüber Angehörigen. Auskunft nur mit Einwilligung des Patienten."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Reihenfolge der Abdomenuntersuchung",
+  "back": "Inspektion, Auskultation, Perkussion, Palpation."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Beginn der körperlichen Untersuchung",
+  "back": "Vorstellung, Händedesinfektion, Erklärung der Untersuchung und Einverständnis des Patienten."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Teach-back-Methode",
+  "back": "Der Patient wiederholt die Information mit eigenen Worten, damit der Arzt Missverständnisse erkennt."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Fachsprache und Patientensprache",
+  "back": "Fachbegriffe werden für den Patienten übersetzt, zum Beispiel Hämatochezie als frisches Blut im Stuhl. Im Bericht gilt die Fachsprache."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Ankündigungssatz bei schlechten Nachrichten",
+  "back": "Ein vorbereitender Satz wie: Leider habe ich keine guten Nachrichten. Er bereitet den Patienten vor."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "Wichtigste Information bei Verdacht auf Schlaganfall",
+  "back": "Der Zeitpunkt, zu dem der Patient zuletzt gesund gesehen wurde, da er über Lyse und Thrombektomie entscheidet."
+ },
+ {
+  "domain": "gespraechsfuehrung_anamnese",
+  "front": "5-A-Schema zur Raucherentwöhnung",
+  "back": "Ask, Advise, Assess, Assist, Arrange."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Bestandteile des Berichts nach § 37 Abs. 5 ÄApprO",
+  "back": "Anamnese, Diagnose, Prognose, Behandlungsplan und Epikrise."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Epikrise",
+  "back": "Zusammenfassende, begründende Bewertung des Verlaufs mit Diagnose und Therapie."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Hauptdiagnose",
+  "back": "Erkrankung, die nach Analyse hauptsächlich den Aufenthalt veranlasst hat."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Nebendiagnose",
+  "back": "Zusätzliche Erkrankung, die Verlauf oder Therapie beeinflusst."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Prognose im Bericht",
+  "back": "Begründete Einschätzung des voraussichtlichen Verlaufs unter Nennung der Einflussfaktoren."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Behandlungsplan",
+  "back": "Konkrete Maßnahmen, Prioritäten und Kontrollen für den Patienten."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Z. n.",
+  "back": "Zustand nach, bezeichnet eine abgeschlossene frühere Erkrankung oder Operation."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Differenzialdiagnose",
+  "back": "Alternative Erklärung der Beschwerden, die mit Gründen für oder gegen sie geprüft wird."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Arbeitsdiagnose",
+  "back": "Vorläufige Diagnose, die nach neuen Befunden überprüft und angepasst wird."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Medikationsplan im Entlassbrief",
+  "back": "Wirkstoff, Dosis, Zeitpunkt, Indikation und Änderungen gegenüber der Aufnahmemedikation."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Allergieanamnese",
+  "back": "Erfragt Arzneimittel-, Kontrastmittel- und Nahrungsmittelunverträglichkeiten zur Therapiesicherheit."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Eigenanamnese",
+  "back": "Frühere Erkrankungen, Operationen und Vorbehandlungen des Patienten."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Familienanamnese",
+  "back": "Erkrankungen bei Verwandten, zum Beispiel Darmkrebs mit Alter bei Diagnose."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Sozialanamnese",
+  "back": "Beruf, Wohnsituation, Alkohol, Nikotin und Unterstützung im Alltag."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Bedeutung des Berichts in der Prüfung",
+  "back": "Er ist Gegenstand der Bewertung und fließt in die Gesamtbetrachtung ein."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Dokumentationspflicht",
+  "back": "Nach § 630f BGB sind Anamnese, Befunde, Therapie und Einwilligungen zu dokumentieren."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Änderungen in der Patientenakte",
+  "back": "Der ursprüngliche Inhalt muss erkennbar bleiben, der Zeitpunkt der Änderung ist festzuhalten."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Struktur der Patientenvorstellung",
+  "back": "Leitsymptom, Anamnese, Befund, Zusammenfassung, Diagnose und Plan."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Entlassbrief: wichtigste Inhalte",
+  "back": "Diagnosen, Therapie, Entlassmedikation, Kontrollen und Empfehlungen für die Weiterbehandlung."
+ },
+ {
+  "domain": "bericht_epikrise",
+  "front": "Ton des ärztlichen Berichts",
+  "back": "Sachlich, präzise, gegliedert, mit korrekter Fachsprache."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Forrest-Klassifikation: Welche Stadien sind endoskopisch therapiebedürftig?",
+  "back": "Ia (spritzend), Ib (Sickerblutung) und IIa (sichtbarer Gefäßstumpf); IIb mit Koagel wird je nach Befund behandelt."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Zeitrahmen der Endoskopie bei oberer GI-Blutung",
+  "back": "Innerhalb von 24 Stunden nach Stabilisierung, bei Varizenverdacht früher (etwa innerhalb von 12 Stunden)."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Glasgow-Blatchford-Score 0 bis 1",
+  "back": "Niedriges Risiko, eine ambulante Versorgung kann erwogen werden."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Akute Varizenblutung: Basistherapie",
+  "back": "Terlipressin, Antibiotikaprophylaxe (zum Beispiel Ceftriaxon) und endoskopische Gummibandligatur."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Primärprophylaxe der Varizenblutung",
+  "back": "Nicht selektiver Betablocker (Carvedilol, Propranolol) oder Gummibandligatur."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Rückfallprophylaxe nach Varizenblutung bei Therapieversagen",
+  "back": "Transjugulärer intrahepatischer portosystemischer Shunt (TIPS) als Rescue-Verfahren."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "H.-pylori-Erstlinientherapie",
+  "back": "Bismut-Quadrupeltherapie mit PPI, Tetrazyklin und Metronidazol über zehn Tage."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Eradikationskontrolle bei H. pylori",
+  "back": "Atemtest oder Stuhlantigen frühestens vier Wochen nach Therapieende und zwei Wochen nach PPI-Pause."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "NSAR-Gastropathie: Mechanismus",
+  "back": "Hemmung der COX mit Verlust gastroprotektiver Prostaglandine."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Ulcus ventriculi: Besonderheit der Kontrolle",
+  "back": "Biopsie und Kontrollendoskopie zum Ausschluss eines Karzinoms."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Zollinger-Ellison-Syndrom",
+  "back": "Gastrinom mit Hypersekretion von Säure, therapieresistenten Ulzera und Durchfall."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Autoimmungastritis Typ A",
+  "back": "Antikörper gegen Parietalzellen und Intrinsic Factor, Risiko für perniziöse Anämie."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "SAAG von 1,1 g/dl oder mehr",
+  "back": "Hinweis auf portale Hypertension als Aszitesursache."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Diuretika bei Zirrhose-Aszites",
+  "back": "Spironolacton und Furosemid im Verhältnis 100 zu 40 mg."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Albuminsubstitution bei Parazentese",
+  "back": "Bei mehr als 5 Litern etwa 8 g Albumin pro entnommenem Liter."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Diagnosekriterium der spontan bakteriellen Peritonitis",
+  "back": "Mindestens 250 neutrophile Granulozyten pro Mikroliter im Aszites."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Therapie der SBP",
+  "back": "Empirische Antibiotika (zum Beispiel Ceftriaxon) plus Albumin; danach Sekundärprophylaxe."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Child-Pugh-Score: Parameter",
+  "back": "Bilirubin, Albumin, INR, Aszites und Enzephalopathie."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Child-Pugh-Stadien",
+  "back": "A 5 bis 6 Punkte, B 7 bis 9 Punkte, C 10 bis 15 Punkte."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "MELD-Score: Parameter",
+  "back": "Bilirubin, INR und Kreatinin, bei MELD-Na zusätzlich Natrium."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatische Enzephalopathie: Therapie",
+  "back": "Auslöser beseitigen, Lactulose, bei Rezidiv zusätzlich Rifaximin."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatorenales Syndrom: Therapie",
+  "back": "Diuretika absetzen, Terlipressin und Albumin, Transplantationsevaluation."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatitis B: Impfimmunität im Serologiebefund",
+  "back": "Anti-HBs positiv bei negativem HBsAg und negativem Anti-HBc."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatitis C: Therapie",
+  "back": "Direkt antivirale Substanzen über 8 bis 12 Wochen, Heilung in über 95 Prozent."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatitis D",
+  "back": "Defektes Virus, tritt nur zusammen mit Hepatitis B auf."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hämochromatose: Befund und Therapie",
+  "back": "Hohe Transferrinsättigung und Ferritin, HFE-Mutation; Aderlass."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Morbus Wilson",
+  "back": "Kupferspeicherung mit niedrigem Coeruloplasmin, Kayser-Fleischer-Ring; Chelatbildner."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Primär biliäre Cholangitis",
+  "back": "Frauen mittleren Alters, antimitochondriale Antikörper, Therapie Ursodesoxycholsäure."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Primär sklerosierende Cholangitis",
+  "back": "Assoziation mit Colitis ulcerosa, perlschnurartige Gänge, Cholangiokarzinomrisiko."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Charcot-Trias",
+  "back": "Fieber, Ikterus und rechtsseitiger Oberbauchschmerz bei Cholangitis."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Reynolds-Pentade",
+  "back": "Charcot-Trias plus Hypotonie und Bewusstseinsstörung, Hinweis auf septische Cholangitis."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Courvoisier-Zeichen",
+  "back": "Prall tastbare, schmerzlose Gallenblase bei Ikterus durch distalen Gallengangsverschluss, meist tumorbedingt."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Akute Pankreatitis: Diagnosekriterien",
+  "back": "Zwei von drei: typischer Schmerz, Lipase über dem Dreifachen der Norm, charakteristische Bildgebung."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Häufigste Ursachen der akuten Pankreatitis",
+  "back": "Gallensteine und Alkohol."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Flüssigkeitstherapie bei akuter Pankreatitis",
+  "back": "Frühe, bedarfsgerechte Gabe von Ringer-Laktat."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Schwere Pankreatitis nach Atlanta",
+  "back": "Persistierendes Organversagen über 48 Stunden."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Colitis ulcerosa: Befallsmuster",
+  "back": "Kontinuierlich vom Rektum aus, auf die Mukosa beschränkt."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Morbus Crohn: Befallsmuster",
+  "back": "Segmentaler, transmuraler Befall des gesamten Magen-Darm-Trakts mit Fisteln und Stenosen."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Toxisches Megakolon",
+  "back": "Kolondurchmesser über 6 cm bei schwerer Kolitis, Notfall mit Perforationsrisiko."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Überwachungskoloskopie bei Colitis ulcerosa",
+  "back": "Etwa acht Jahre nach Krankheitsbeginn bei ausgedehntem Befall."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Divertikulitis nach Hinchey",
+  "back": "Ib parakolischer Abszess, II Becken- oder Retroperitonealabszess, III eitrige, IV fäkale Peritonitis."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatozelluläres Karzinom: Screening",
+  "back": "Sonografie alle sechs Monate bei Zirrhose."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Paracetamolvergiftung",
+  "back": "N-Acetylcystein als Antidot, Spiegel im Rumack-Matthew-Nomogramm ab der vierten Stunde."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Zöliakie: Diagnostik",
+  "back": "Transglutaminase-IgA und Gesamt-IgA unter glutenhaltiger Kost, Duodenalbiopsie."
+ },
+ {
+  "domain": "gastro_hepatologie",
+  "front": "Hepatitis A: Übertragung und Nachweis",
+  "back": "Fäkal-oral; akute Infektion durch Anti-HAV-IgM, Impfung schützt."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Philadelphia-Chromosom: Translokation und Gen?",
+  "back": "t(9;22) mit BCR-ABL-Fusion, typisch für die CML. Therapie mit Tyrosinkinaseinhibitoren wie Imatinib."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Translokation der akuten Promyelozytenleukämie?",
+  "back": "t(15;17) mit PML-RARA. Sofort ATRA geben, hohe Blutungsgefahr durch DIC."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Was sind Auerstäbchen?",
+  "back": "Nadelförmige Einschlüsse in Myeloblasten, beweisend für eine myeloische Leukämie."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Mindestanteil Blasten im Knochenmark für die Diagnose AML?",
+  "back": "In der Regel mindestens 20 %, bei bestimmten Translokationen auch weniger."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Was sind Gumprecht-Kernschatten (Smudge-Zellen)?",
+  "back": "Zerquetschte Lymphozyten im Blutausstrich, typisch für die CLL."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Wann wird eine CLL behandelt?",
+  "back": "Bei Symptomen: Zytopenien, B-Symptomen, rasch wachsenden Lymphknoten oder kurzer Lymphozytenverdopplungszeit. Im frühen Stadium Watch and wait."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Mutation bei Polycythaemia vera?",
+  "back": "JAK2-V617F in über 95 %. Therapie: Aderlass auf Hämatokrit unter 45 % und niedrig dosiertes ASS."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Typische Zellen beim Hodgkin-Lymphom?",
+  "back": "Reed-Sternberg-Zellen, große mehrkernige Zellen mit Eulenaugen-Nukleolen."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "B-Symptome?",
+  "back": "Fieber über 38 °C, Nachtschweiß und Gewichtsverlust über 10 % in sechs Monaten."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Ann-Arbor-Stadium II?",
+  "back": "Befall von zwei oder mehr Lymphknotenregionen auf einer Seite des Zwerchfells."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Standardtherapie des DLBCL?",
+  "back": "R-CHOP: Rituximab, Cyclophosphamid, Doxorubicin, Vincristin, Prednisolon."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Translokation und Besonderheit des Burkitt-Lymphoms?",
+  "back": "t(8;14) mit c-MYC. Extrem hohe Proliferation, hohes Risiko für ein Tumorlysesyndrom."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Translokation des follikulären Lymphoms?",
+  "back": "t(14;18) mit BCL2-Überexpression, die Apoptose hemmt."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Translokation des Mantelzelllymphoms?",
+  "back": "t(11;14) mit Überexpression von Cyclin D1."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Vor Rituximab prüfen?",
+  "back": "Hepatitis-B-Status (HBsAg, Anti-HBc) wegen Reaktivierungsgefahr."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "CRAB beim Plasmozytom?",
+  "back": "Calcium erhöht, Renale Insuffizienz, Anämie, Bone (Knochenläsionen)."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Wichtige Diagnostik beim multiplen Myelom?",
+  "back": "Immunfixation in Serum und Urin, freie Leichtketten, Knochenmarkbiopsie und Low-Dose-Ganzkörper-CT."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Unterschied MGUS zu Myelom?",
+  "back": "MGUS: Paraprotein unter 30 g/l, Plasmazellen unter 10 %, kein Organschaden. Myelom: Endorganschäden oder mehr Plasmazellen."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Kiefernekrose: welche Medikamente?",
+  "back": "Bisphosphonate und Denosumab. Vorbeugung durch zahnärztliche Sanierung vor Beginn."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Albuminkorrektur des Calciums?",
+  "back": "Ca korrigiert in mmol/l gleich gemessenes Ca plus 0,02 mal (40 minus Albumin in g/l)."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Wie ist die febrile Neutropenie definiert?",
+  "back": "Neutrophile unter 500/µl und Fieber von mindestens 38,3 °C einmalig oder 38,0 °C über eine Stunde."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Erstmaßnahme bei febriler Neutropenie?",
+  "back": "Blutkulturen und innerhalb einer Stunde pseudomonaswirksame i.v. Breitbandantibiose, zum Beispiel Piperacillin/Tazobactam."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Laborbild beim Tumorlysesyndrom?",
+  "back": "Hyperkaliämie, Hyperphosphatämie, Hyperurikämie und Hypokalzämie."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Prophylaxe des Tumorlysesyndroms?",
+  "back": "Hydratation, bei hohem Risiko Rasburicase, bei niedrigem Risiko Allopurinol."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Kontraindikation für Rasburicase?",
+  "back": "G6PD-Mangel, weil Hämolyse und Methämoglobinbildung drohen."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Antidot bei Heparinüberdosierung?",
+  "back": "Protamin."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Antidot von Dabigatran?",
+  "back": "Idarucizumab."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Therapie schwerer Blutung unter Phenprocoumon?",
+  "back": "Vitamin K und Prothrombinkomplexkonzentrat (PPSB)."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "4T-Score: wofür?",
+  "back": "Wahrscheinlichkeit einer heparininduzierten Thrombozytopenie: Thrombozytenabfall, Zeitpunkt, Thrombose, andere Ursachen."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "TTP: Ursache und Therapie?",
+  "back": "ADAMTS13-Mangel, meist durch Autoantikörper. Plasmaaustausch und Glukokortikoide, keine Thrombozytentransfusion."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Hämophilie A: Labor und Vererbung?",
+  "back": "aPTT verlängert, Quick normal, Faktor VIII erniedrigt. X-chromosomal rezessiv."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Cisplatin: wichtige Nebenwirkungen?",
+  "back": "Nephrotoxizität, Ototoxizität, Polyneuropathie und starke Übelkeit."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Doxorubicin: Hauptrisiko?",
+  "back": "Kumulative Kardiotoxizität, Echokardiografie vor und während der Therapie."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Cyclophosphamid: spezifische Nebenwirkung und Schutz?",
+  "back": "Hämorrhagische Zystitis durch Acrolein, Schutz durch Mesna und Hydratation."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Methotrexat-Rescue?",
+  "back": "Folinsäure (Leucovorin), dazu alkalische Hydratation."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "DPD-Mangel: welche Zytostatika?",
+  "back": "5-Fluorouracil und Capecitabin, schwere Toxizität bei verzögertem Abbau."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Tumormarker nach Kolonkarzinomresektion?",
+  "back": "CEA zur Verlaufskontrolle, nicht zum Screening."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Courvoisier-Zeichen?",
+  "back": "Schmerzlos tastbare, prallelastische Gallenblase bei Ikterus, Hinweis auf Pankreaskopfkarzinom oder Gallengangtumor."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Paraneoplasie beim kleinzelligen Bronchialkarzinom?",
+  "back": "SIADH mit Hyponatriämie, auch ACTH-Bildung und Lambert-Eaton-Syndrom möglich."
+ },
+ {
+  "domain": "haematologie_onkologie",
+  "front": "Residualtumor R1?",
+  "back": "Mikroskopischer Tumorrest am Resektionsrand."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "qSOFA: drei Kriterien",
+  "back": "Atemfrequenz ab 22/min, systolischer Blutdruck bis 100 mmHg, veränderte Bewusstseinslage. Ab 2 Punkten ist eine Sepsis wahrscheinlich."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Definition Sepsis nach Sepsis-3",
+  "back": "Lebensbedrohliche Organdysfunktion durch eine fehlregulierte Wirtsantwort auf eine Infektion, erfasst durch einen SOFA-Anstieg um mindestens 2 Punkte."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Septischer Schock: Kriterien",
+  "back": "Vasopressorbedarf für einen mittleren arteriellen Druck von mindestens 65 mmHg und Laktat über 2 mmol/l trotz ausreichender Volumengabe."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Vasopressor der ersten Wahl im septischen Schock",
+  "back": "Noradrenalin, zum Beispiel über einen zentralen Zugang, mit Zielwert mittlerer arterieller Druck 65 mmHg."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Initiale Volumengabe bei Sepsis mit Hypotonie",
+  "back": "Etwa 30 ml/kg balancierte Kristalloide in den ersten Stunden, danach Anpassung an Reaktion und Perfusion."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Blutkulturen: Vorgehen",
+  "back": "Zwei Paare (aerob und anaerob) aus getrennten Punktionsstellen vor der ersten Antibiotikagabe, ohne die Therapie zu verzögern."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "CURB-65: Bestandteile",
+  "back": "Confusion, Urea (Harnstoff über 7 mmol/l), Respiratory rate ab 30/min, Blood pressure (unter 90 systolisch oder bis 60 diastolisch), Alter ab 65."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Ambulant erworbene Pneumonie, leicht: Standardantibiotikum",
+  "back": "Aminopenicillin wie Amoxicillin für 5 bis 7 Tage, bei Allergie Doxycyclin oder Makrolid."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Legionellen: Diagnostik und Therapie",
+  "back": "Antigennachweis im Urin und PCR. Therapie mit Fluorchinolon oder Makrolid. Typisch sind Durchfall, Hyponatriämie und Verwirrtheit."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Warum wirken Betalaktame nicht bei Mykoplasmen?",
+  "back": "Mykoplasmen haben keine Zellwand. Therapie mit Makrolid oder Doxycyclin."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Aspirationspneumonie: Antibiotikawahl",
+  "back": "Aminopenicillin mit Betalaktamasehemmer, zum Beispiel Ampicillin/Sulbactam, mit Anaerobierabdeckung."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Nosokomiale Pneumonie: Zeitkriterium",
+  "back": "Beginn mehr als 48 Stunden nach Krankenhausaufnahme, Erreger oft gramnegative Stäbchen und Staphylococcus aureus."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Unkomplizierte Zystitis: Mittel der ersten Wahl",
+  "back": "Fosfomycin-Trometamol 3 g einmalig, Nitrofurantoin, Nitroxolin oder Pivmecillinam."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Nitrofurantoin: wichtige Kontraindikationen",
+  "back": "Deutlich eingeschränkte Nierenfunktion und Glukose-6-Phosphat-Dehydrogenase-Mangel. Außerdem Vorsicht in der späten Schwangerschaft."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Asymptomatische Bakteriurie: Therapie",
+  "back": "Nicht behandeln, außer in der Schwangerschaft und vor urologischen Eingriffen mit Schleimhautverletzung."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Obstruktive Pyelonephritis: Notfallmaßnahme",
+  "back": "Harnableitung durch Doppel-J-Katheter oder Nephrostomie zusätzlich zur Antibiose."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Hauptkriterien der Endokarditis nach Duke",
+  "back": "Positive Blutkulturen mit typischem Erreger und bildgebender Nachweis der Klappenbeteiligung, zum Beispiel Vegetation im Echo."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Osler-Knötchen und Janeway-Läsionen: Unterschied",
+  "back": "Osler-Knötchen sind schmerzhaft und immunologisch, Janeway-Läsionen schmerzlos und embolisch-septisch."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Endokarditisprophylaxe: Patientengruppe",
+  "back": "Hochrisikopatienten wie Träger von Klappenprothesen oder mit früherer Endokarditis, vor Eingriffen mit Verletzung der Gingiva."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Meningitis: Liquor bakteriell",
+  "back": "Granulozytäre Pleozytose, Eiweiß erhöht, Glukose erniedrigt, Laktat über 3,5 mmol/l."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Kalkulierte Therapie der bakteriellen Meningitis beim Erwachsenen",
+  "back": "Ceftriaxon 2 g alle 12 Stunden plus Ampicillin 2 g alle 4 Stunden (Listerienabdeckung) und Dexamethason 10 mg alle 6 Stunden."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Warum wird Ampicillin bei Meningitis älterer Patienten ergänzt?",
+  "back": "Wegen Listerien, gegen die Cephalosporine nicht wirken."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Therapie der Herpes-simplex-Enzephalitis",
+  "back": "Aciclovir 10 mg/kg intravenös alle 8 Stunden, sofort bei Verdacht und mit ausreichender Hydratation."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Meningokokken: Chemoprophylaxe für enge Kontaktpersonen",
+  "back": "Rifampicin oder Ciprofloxacin als Einmaldosis, möglichst innerhalb von 24 Stunden."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Standardtherapie Tuberkulose",
+  "back": "2 Monate Isoniazid, Rifampicin, Pyrazinamid, Ethambutol, danach 4 Monate Isoniazid und Rifampicin."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Isoniazid: Nebenwirkung und Prophylaxe",
+  "back": "Periphere Neuropathie und Hepatotoxizität. Vitamin B6 beugt der Neuropathie vor."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Ethambutol: wichtige Nebenwirkung",
+  "back": "Optikusneuritis mit gestörtem Farbsehen. Regelmäßige Sehkontrolle nötig."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "MDR-Tuberkulose: Definition",
+  "back": "Resistenz mindestens gegen Isoniazid und Rifampicin."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "HIV: Suchtest der Wahl",
+  "back": "Kombinationstest mit Antikörper und p24-Antigen (vierte Generation), bei reaktivem Befund Bestätigungstest."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "CD4-Zahl und Pneumocystis-Prophylaxe",
+  "back": "Unter 200/µl wird Cotrimoxazol zur Prophylaxe gegeben."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Zerebrale Toxoplasmose: Bildgebung und Therapie",
+  "back": "Mehrere ringförmig anreichernde Läsionen bei CD4 unter 100. Pyrimethamin mit Sulfadiazin und Folinsäure."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Clostridioides difficile: Therapie der ersten Episode",
+  "back": "Fidaxomicin oder orales Vancomycin 4 mal 125 mg über 10 Tage. Loperamid vermeiden."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Hygienemaßnahme bei Clostridioides difficile",
+  "back": "Händewaschen mit Wasser und Seife, da Sporen alkoholresistent sind, Einzelzimmer, sporozide Flächendesinfektion."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "MRSA: Resistenzmechanismus",
+  "back": "mecA-Gen kodiert PBP2a mit geringer Affinität zu Betalaktamen."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Daptomycin: Einschränkung",
+  "back": "Bei Pneumonie unwirksam, da durch Surfactant inaktiviert."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "ESBL: Mittel der Wahl bei schwerer Infektion",
+  "back": "Carbapeneme, zum Beispiel Meropenem."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "4MRGN: Definition",
+  "back": "Multiresistenter gramnegativer Keim mit Resistenz gegen Acylureidopenicilline, Cephalosporine der dritten und vierten Generation, Carbapeneme und Fluorchinolone."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Fluorchinolone: typische Nebenwirkungen",
+  "back": "Sehnenschäden und Achillessehnenruptur, QT-Verlängerung, Krampfschwelle gesenkt, Neuropathie."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Aminoglykoside: Nebenwirkungen",
+  "back": "Nephrotoxizität und Ototoxizität. Spiegelkontrolle und einmal tägliche Gabe."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Vancomycin: Infusionsreaktion",
+  "back": "Histaminfreisetzung bei zu schneller Gabe (Red-man-Syndrom), Infusion verlangsamen."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Tetrazykline: Kontraindikationen",
+  "back": "Schwangerschaft und Kinder unter 8 Jahren wegen Zahn- und Knochenschäden."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Meropenem und Valproat",
+  "back": "Meropenem senkt den Valproatspiegel stark, Anfallsrisiko. Kombination vermeiden."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Brivudin: gefährliche Interaktion",
+  "back": "Mit 5-Fluorouracil und anderen Fluoropyrimidinen wegen der Hemmung der Dihydropyrimidindehydrogenase schwere, teils tödliche Toxizität."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Erythema migrans: Therapie",
+  "back": "Doxycyclin über 10 bis 14 Tage, Alternativen Amoxicillin oder Cefuroxim."
+ },
+ {
+  "domain": "infektiologie_antibiotika",
+  "front": "Fieber nach Tropenaufenthalt: erste Untersuchung",
+  "back": "Malariadiagnostik mit dicken Tropfen und Blutausstrich sowie Schnelltest, bei negativem Ergebnis wiederholen."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Lysefenster beim ischämischen Schlaganfall",
+  "back": "Standardlyse mit Alteplase bis 4,5 Stunden nach sicher bekanntem Symptombeginn, bei unbekanntem Beginn nach MRT-Mismatch (DWI ohne FLAIR) möglich."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Alteplase-Dosierung beim Schlaganfall",
+  "back": "0,9 mg/kg Körpergewicht, höchstens 90 mg. Zehn Prozent als Bolus, der Rest über 60 Minuten."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Blutdruckgrenzen bei Lyse",
+  "back": "Vor der Lyse höchstens 185/110 mmHg, in den ersten 24 Stunden danach unter 180/105 mmHg."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Wichtige Kontraindikationen der Lyse",
+  "back": "Intrakranielle Blutung, INR über 1,7 unter Vitamin-K-Antagonisten, DOAK-Einnahme innerhalb von etwa 48 Stunden, schwere Blutung, Blutzucker unter 50 mg/dl."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Thrombektomie: Indikation und Zeitfenster",
+  "back": "Verschluss großer hirnversorgender Arterien (zum Beispiel M1). Bis 6 Stunden regulär, bis 24 Stunden bei Mismatch in der Perfusions- oder MRT-Bildgebung."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "NIHSS",
+  "back": "Skala von 0 bis 42 Punkten zur Beurteilung des Schweregrads eines Schlaganfalls. Höhere Werte bedeuten schwerere Ausfälle."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "ABCD2-Score",
+  "back": "Risikoeinschätzung nach TIA: Alter, Blutdruck, Klinik, Dauer, Diabetes. 6 bis 7 Punkte hohes, 4 bis 5 mittleres, 0 bis 3 niedriges Risiko."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "CHA2DS2-VASc",
+  "back": "Score für das Schlaganfallrisiko bei Vorhofflimmern. Herzinsuffizienz, Hypertonie, Diabetes, Gefäßerkrankung, weibliches Geschlecht und Alter 65 bis 74 Jahre je 1 Punkt, Alter ab 75 Jahre und früherer Schlaganfall je 2 Punkte."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Antikoagulation bei mechanischer Herzklappe",
+  "back": "Vitamin-K-Antagonist (zum Beispiel Phenprocoumon) mit INR-Kontrolle. Direkte orale Antikoagulanzien sind hierfür nicht zugelassen."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Sekundärprophylaxe nach ischämischem Schlaganfall",
+  "back": "Thrombozytenaggregationshemmer, Statin, Blutdruckeinstellung und Risikofaktorkontrolle. Bei Vorhofflimmern stattdessen orale Antikoagulation."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Duale Plättchenhemmung nach leichtem Schlaganfall",
+  "back": "ASS plus Clopidogrel für 21 Tage bei leichtem Schlaganfall oder Hochrisiko-TIA, danach Monotherapie."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Karotisstenose: Operationsindikation",
+  "back": "Symptomatische Stenose ab etwa 70 Prozent (NASCET) profitiert von einer Revaskularisation, möglichst innerhalb von zwei Wochen nach dem Ereignis."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Schlaganfallsyndrom der A. cerebri media",
+  "back": "Brachiofazial betonte Halbseitenlähmung, bei dominanter Seite Aphasie, bei nicht dominanter Seite Neglect."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Schlaganfallsyndrom der A. cerebri posterior",
+  "back": "Homonyme Hemianopsie zur Gegenseite durch Ischämie der Sehrinde im Okzipitallappen."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Wallenberg-Syndrom",
+  "back": "Dorsolateraler Medulla-Infarkt mit Schwindel, Schluckstörung, Horner-Syndrom und gekreuzter dissoziierter Sensibilitätsstörung."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Hemikraniektomie beim Schlaganfall",
+  "back": "Dekompression beim malignen Mediainfarkt mit Schwellung, innerhalb von 48 Stunden, bei jüngeren Patienten lebensrettend."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Subarachnoidalblutung: Leitsymptom und Diagnostik",
+  "back": "Vernichtungskopfschmerz. Native CT, bei negativem CT später Lumbalpunktion mit Xanthochromie, dann Angiografie."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Nimodipin",
+  "back": "Kalziumantagonist zur Vorbeugung verzögerter zerebraler Ischämien durch Vasospasmus nach Subarachnoidalblutung."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Antagonisierung von Phenprocoumon bei Hirnblutung",
+  "back": "Prothrombinkomplex-Konzentrat plus Vitamin K intravenös."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Status epilepticus: Stufentherapie",
+  "back": "Erste Stufe Benzodiazepin (Lorazepam 0,1 mg/kg, bis 4 mg), zweite Stufe Levetiracetam, Valproat oder Lacosamid, dritte Stufe Narkose."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Antiepileptika in der Schwangerschaft",
+  "back": "Valproat wegen Fehlbildungsrisiko vermeiden. Lamotrigin oder Levetiracetam bevorzugen."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Absence-Epilepsie: Therapie",
+  "back": "Ethosuximid oder Valproat. Carbamazepin und Phenytoin können Absencen verstärken."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Unterscheidung Anfall und Synkope",
+  "back": "Anfall: Zungenbiss seitlich, postiktale Verwirrtheit, längere Dauer. Synkope: Blässe, kurze Bewusstlosigkeit, rasche Erholung."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Therapie des Alkoholentzugsanfalls",
+  "back": "Benzodiazepine oder Clomethiazol, dazu Thiamin zur Vorbeugung der Wernicke-Enzephalopathie."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Bakterielle Meningitis: Sofortmaßnahmen",
+  "back": "Blutkulturen, dann sofort Dexamethason und Ceftriaxon, Lumbalpunktion bei fehlenden Hirndruckzeichen. Zusätzlich Ampicillin gegen Listerien."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Liquor bei bakterieller Meningitis",
+  "back": "Granulozytäre Pleozytose, Eiweiß erhöht, Glukose erniedrigt, Laktat über 3,5 mmol/l."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Meningismuszeichen",
+  "back": "Nackensteifigkeit, Kernig (Streckhemmung im Knie bei gebeugter Hüfte) und Brudzinski (Beugung der Beine bei Nackenbeugung)."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Herpes-simplex-Enzephalitis",
+  "back": "Fieber, Wesensänderung, Anfälle, Temporallappenläsionen. Aciclovir 10 mg/kg alle 8 Stunden sofort bei Verdacht."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Neuroborreliose",
+  "back": "Fazialisparese oder Radikulitis nach Zeckenstich mit lymphozytärer Pleozytose. Therapie mit Ceftriaxon oder Doxycyclin."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Parkinson-Kardinalsymptome",
+  "back": "Rigor, Ruhetremor, Akinese und posturale Instabilität."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Levodopa mit Benserazid",
+  "back": "Benserazid hemmt die periphere Dopa-Decarboxylase und verringert Übelkeit. Wearing-off wird mit kürzeren Intervallen oder COMT- oder MAO-B-Hemmern behandelt."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Antiemetikum bei Parkinson",
+  "back": "Domperidon, da es die Blut-Hirn-Schranke kaum überwindet. Metoclopramid und Haloperidol sind kontraindiziert."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Lewy-Körperchen-Demenz",
+  "back": "Fluktuierende Kognition, optische Halluzinationen, Parkinsonismus. Neuroleptika führen zu schwerer Überempfindlichkeit."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Alzheimer-Therapie",
+  "back": "Donepezil bei leichter bis mittelschwerer Demenz, Memantin bei mittelschwerer bis schwerer Demenz."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Normaldruckhydrozephalus",
+  "back": "Hakim-Trias aus Gangstörung, Demenz und Harninkontinenz. Therapie mit ventrikuloperitonealem Shunt."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Guillain-Barré-Syndrom",
+  "back": "Aufsteigende Lähmung mit Areflexie nach Infekt, Liquor mit zytoalbuminärer Dissoziation. Therapie mit Immunglobulinen oder Plasmapherese."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Myasthenia gravis: Diagnostik und Therapie",
+  "back": "Belastungsabhängige Ptosis und Doppelbilder, Acetylcholinrezeptor-Antikörper, Thymom suchen. Pyridostigmin als Basistherapie."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Medikamente, die Myasthenie verschlechtern",
+  "back": "Fluorchinolone, Aminoglykoside, Makrolide, Magnesium und Betablocker."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Wernicke-Enzephalopathie",
+  "back": "Verwirrtheit, Ataxie, Augenmotilitätsstörung bei Alkoholkrankheit. Thiamin intravenös vor Glukose."
+ },
+ {
+  "domain": "neurologie_schlaganfall",
+  "front": "Cushing-Reflex",
+  "back": "Blutdruckanstieg, Bradykardie und unregelmäßige Atmung als Zeichen erhöhten Hirndrucks."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Welche vier Punkte nennt das Alvarado-Schema (Beispiele)?",
+  "back": "Schmerzwanderung, Anorexie, Übelkeit, Druckschmerz rechts unten, Loslassschmerz, Fieber, Leukozytose, Linksverschiebung (Maximum 10 Punkte)."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "McBurney-Punkt?",
+  "back": "Auf der Linie zwischen Nabel und rechter Spina iliaca anterior superior, an der Grenze vom mittleren zum äußeren Drittel."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Lanz-Punkt?",
+  "back": "Auf der Verbindungslinie beider Spinae iliacae anteriores superiores an der Grenze vom rechten zum mittleren Drittel."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Rovsing-Zeichen?",
+  "back": "Schmerz im rechten Unterbauch beim Ausstreichen des Kolons in Richtung Zökum, Hinweis auf Appendizitis."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Therapie der unkomplizierten Appendizitis?",
+  "back": "Appendektomie, meist laparoskopisch, mit einmaliger perioperativer Antibiotikaprophylaxe."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Murphy-Zeichen?",
+  "back": "Atemstopp bei Palpation unter dem rechten Rippenbogen während der Einatmung, Hinweis auf akute Cholezystitis."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Charcot-Trias bei Cholangitis?",
+  "back": "Fieber mit Schüttelfrost, Ikterus und rechtsseitiger Oberbauchschmerz."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Reynolds-Pentade?",
+  "back": "Charcot-Trias plus Hypotonie und Bewusstseinsstörung, Zeichen der septischen Cholangitis."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Murphy-Zeichen",
+  "back": "Atemabhängiger Stopp der Einatmung bei tiefer Palpation unter dem rechten Rippenbogen, Hinweis auf akute Cholezystitis."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Therapie der akuten Cholezystitis?",
+  "back": "Frühe laparoskopische Cholezystektomie in den ersten Tagen mit Antibiotika bei operablem Patienten."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Critical View of Safety?",
+  "back": "Sicherheitsdarstellung vor Durchtrennung: Calot-Dreieck freipräpariert, nur zwei Strukturen (Zystikus und Arterie) ziehen zur Gallenblase."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Unterschied direkte und indirekte Leistenhernie?",
+  "back": "Indirekt: lateral der Vasa epigastrica inferiora durch den inneren Leistenring. Direkt: medial davon im Hesselbach-Dreieck."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Warum wird die Schenkelhernie operiert?",
+  "back": "Sie klemmt häufig ein, besonders bei älteren Frauen, und liegt unterhalb des Leistenbandes."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Richter-Hernie?",
+  "back": "Nur ein Teil der Darmwand ist eingeklemmt, die Passage kann zunächst erhalten bleiben."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Platzbauch, Erstmaßnahme?",
+  "back": "Eingeweide mit feuchten sterilen Kompressen abdecken, Patient nüchtern lassen, Notfallrevision."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Auskultation beim mechanischen Ileus?",
+  "back": "Klingende, hochgestellte Darmgeräusche mit Koliken."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Auskultation beim paralytischen Ileus?",
+  "back": "Stille, die Darmgeräusche fehlen."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Zeichen freier Luft im Röntgen?",
+  "back": "Sichelförmige Luft unter dem Zwerchfell im Stehen oder Linksseitenlage-Aufnahme."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Hinchey-Stadium III?",
+  "back": "Eitrige Peritonitis bei perforierter Divertikulitis, Notfalloperation nötig."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Hartmann-Operation?",
+  "back": "Sigmaresektion mit endständigem Kolostoma und blindem Verschluss des Rektumstumpfs."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Rolle des CEA?",
+  "back": "Verlaufsmarker nach Resektion des kolorektalen Karzinoms, kein Screeningtest."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Rektumkarzinom, mittleres Drittel, cT3 N+?",
+  "back": "Neoadjuvante Radio(chemo)therapie, danach totale mesorektale Exzision."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Adjuvante Therapie beim Kolonkarzinom Stadium III?",
+  "back": "Chemotherapie mit Fluoropyrimidin und Oxaliplatin über drei bis sechs Monate."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Genetik des Lynch-Syndroms?",
+  "back": "Defekte der Mismatch-Reparatur-Gene wie MLH1, MSH2, MSH6, PMS2."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Genetik der FAP?",
+  "back": "Mutation des APC-Gens, hunderte Adenome, prophylaktische Kolektomie nötig."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Frühdumping und Spätdumping?",
+  "back": "Früh: 10 bis 30 Minuten nach Essen durch Osmose. Spät: ein bis drei Stunden danach durch Hypoglykämie."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Operation bei Pankreaskopfkarzinom?",
+  "back": "Partielle Duodenopankreatektomie nach Kausch-Whipple, auch pyloruserhaltend."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Step-up-Konzept bei infizierter Pankreasnekrose?",
+  "back": "Antibiotika, dann perkutane oder endoskopische Drainage, erst danach bei Bedarf Nekrosektomie."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Zeitpunkt der Cholezystektomie bei leichter biliärer Pankreatitis?",
+  "back": "Im gleichen stationären Aufenthalt nach Abklingen der Entzündung."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Therapie der Ulkusperforation?",
+  "back": "Notfalloperation mit Übernähung, Lavage, PPI und Helicobacter-Diagnostik."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Breischluck bei Achalasie?",
+  "back": "Vogelschnabelartige Verengung des distalen Ösophagus mit prästenotischer Erweiterung."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Mackler-Trias?",
+  "back": "Erbrechen, Thoraxschmerz und Hautemphysem bei Boerhaave-Syndrom."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Risiko für Adenokarzinom des Ösophagus?",
+  "back": "Barrett-Ösophagus durch chronischen Reflux."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Indikation zur Adipositaschirurgie?",
+  "back": "BMI ab 40 oder ab 35 mit Komorbidität nach erfolglosem konservativem Versuch."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Impfungen nach Splenektomie?",
+  "back": "Pneumokokken, Meningokokken und Haemophilus influenzae Typ b, möglichst vor elektiver Operation."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Goligher-Einteilung der Hämorrhoiden?",
+  "back": "I proktoskopisch sichtbar, II spontan reponibler Prolaps, III manuell reponibel, IV irreponibel."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Medikamentöse Therapie der chronischen Analfissur?",
+  "back": "Topische Calciumkanalblocker oder Nitrate zur Senkung des Sphinktertonus."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Anorektale Abszessbehandlung?",
+  "back": "Inzision und Drainage, Antibiotika allein genügen nicht."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Ileostoma im Alltag?",
+  "back": "Dünnflüssiger, enzymreicher Stuhl, Hautschutz und Flüssigkeitsbilanz sind wichtig."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Zeitfenster der Anastomoseninsuffizienz?",
+  "back": "Typisch der vierte bis siebte postoperative Tag mit Fieber, Tachykardie und CRP-Anstieg."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "ERAS?",
+  "back": "Beschleunigte Genesung durch kurze Nüchternheit, multimodale Analgesie, frühe Ernährung und frühe Mobilisation."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Nüchternheitsregel?",
+  "back": "Feste Nahrung bis sechs Stunden, klare Flüssigkeit bis zwei Stunden vor Narkose."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Mindestrestvolumen der Leber nach Resektion?",
+  "back": "Etwa 25 bis 30 Prozent bei gesunder Leber, mehr bei Zirrhose."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Rigler-Trias?",
+  "back": "Ileus, Pneumobilie und ektoper Gallenstein beim Gallensteinileus."
+ },
+ {
+  "domain": "viszeralchirurgie",
+  "front": "Meckel-Divertikel, Lage?",
+  "back": "Im terminalen Ileum etwa 60 bis 100 cm oral der Bauhin-Klappe, Rest des Ductus omphaloentericus, kann ektope Magenschleimhaut enthalten."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Fontaine-Stadien der pAVK",
+  "back": "I: beschwerdefrei. IIa: Gehstrecke über 200 m. IIb: Gehstrecke unter 200 m. III: Ruheschmerz. IV: Nekrose oder Gangrän."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Knöchel-Arm-Index: Berechnung und Grenzwerte",
+  "back": "Systolischer Knöcheldruck geteilt durch Armdruck. Unter 0,9 sichert die pAVK, über 1,3 spricht für Mediasklerose mit unzuverlässigem Wert."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was ist die Basistherapie bei pAVK im Stadium II?",
+  "back": "Strukturiertes Gehtraining, Rauchstopp, Statin, Blutdruck- und Diabeteseinstellung und eine Thrombozytenaggregationshemmung."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Welche sechs Zeichen kennzeichnen den akuten Arterienverschluss?",
+  "back": "Schmerz, Blässe, Gefühlsstörung, Pulslosigkeit, Bewegungsunfähigkeit und Schock bzw. Erschöpfung (die sechs P nach Pratt)."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Erstmaßnahmen beim akuten Beinarterienverschluss",
+  "back": "Heparin intravenös, Bein tief lagern und weich polstern, Analgesie, nicht wärmen, Gefäßchirurgie informieren."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Wie lange toleriert die Skelettmuskulatur eine komplette Ischämie ungefähr?",
+  "back": "Etwa sechs Stunden. Danach drohen irreversible Schäden und ein Reperfusionssyndrom."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was ist eine Fogarty-Embolektomie?",
+  "back": "Entfernung eines Embolus mit einem Ballonkatheter, der über eine Arteriotomie hinter den Embolus geschoben und zurückgezogen wird."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Reperfusionssyndrom: Folgen und Therapie",
+  "back": "Kompartmentsyndrom, Hyperkaliämie, Myoglobinurie und Azidose. Bei Kompartment hilft die Fasziotomie, zusätzlich Volumen und Monitoring."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Ab wann spricht man von einem Aortenaneurysma?",
+  "back": "Bei einem Durchmesser der Aorta von mehr als 3 Zentimetern."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Operationsschwelle beim asymptomatischen Bauchaortenaneurysma",
+  "back": "Etwa 5,5 cm bei Männern, etwa 5,0 cm bei Frauen. Schnelles Wachstum oder Symptome sind weitere Gründe."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Wer hat Anspruch auf das Aortenscreening?",
+  "back": "Männer ab 65 Jahren, einmalig mit Ultraschall der Bauchaorta."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Typische Trias der Aortenruptur",
+  "back": "Plötzlicher Bauch- oder Rückenschmerz, pulsierender Tumor und Schock."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was ist ein Endoleak?",
+  "back": "Weiterbestehender Blutfluss in den Aneurysmasack außerhalb der Stentprothese nach EVAR. Es erfordert Kontrollen und gegebenenfalls Intervention."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Stanford A und B der Aortendissektion",
+  "back": "Typ A betrifft die Aorta ascendens und wird dringlich operiert. Typ B betrifft nur die Aorta descendens und wird häufig medikamentös oder endovaskulär behandelt."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Wann ist bei Karotisstenose eine Revaskularisation indiziert?",
+  "back": "Bei symptomatischer Stenose ab etwa 50 bis 60 Prozent, möglichst innerhalb von 14 Tagen nach dem Ereignis. Asymptomatisch nur bei hochgradiger Stenose mit weiteren Risiken."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Erstdiagnostik der Karotisstenose",
+  "back": "Duplexsonografie der Halsgefäße. Bei unklaren Befunden folgen CT- oder MR-Angiografie."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was versteht man unter Amaurosis fugax?",
+  "back": "Vorübergehende einseitige Erblindung durch Embolie in die A. ophthalmica, meist aus einer Karotisstenose. Sie zählt als TIA."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Typische Komplikationen der Karotis-Thrombendarteriektomie",
+  "back": "Schlaganfall, Nachblutung mit Halshämatom, Läsionen des N. hypoglossus oder N. vagus, Hyperperfusionssyndrom."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Trendelenburg-Test: Befund und Aussage",
+  "back": "Rasche Füllung der Venen von oben nach Lösen der Staubinde zeigt eine insuffiziente Stammvene an der Crosse."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was prüft der Perthes-Test?",
+  "back": "Die Durchgängigkeit des tiefen Venensystems vor einer Varizenoperation."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "CEAP-Klassifikation: Klasse C5 und C6",
+  "back": "C5 ist ein abgeheiltes, C6 ein florides venöses Ulkus."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Standardtherapien der Stammvarikose",
+  "back": "Endovenöse Thermoablation, Crossektomie mit Stripping oder Sklerotherapie in ausgewählten Fällen."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Wells-Score bei Verdacht auf Beinvenenthrombose: Konsequenz",
+  "back": "Bei geringer Wahrscheinlichkeit D-Dimer-Test, bei hoher direkt Kompressionssonografie."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Therapie der tiefen Beinvenenthrombose",
+  "back": "Therapeutische Antikoagulation mit DOAK oder niedermolekularem Heparin, mindestens drei Monate, Kompression nach Bedarf."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was ist eine Phlegmasia coerulea dolens?",
+  "back": "Massive Beinvenenthrombose mit stark geschwollenem, bläulichem Bein und drohender arterieller Ischämie, ein Notfall."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Heparininduzierte Thrombozytopenie Typ II: Zeitpunkt und Maßnahme",
+  "back": "Thrombozytenabfall meist 5 bis 14 Tage nach Heparinbeginn mit Thromboserisiko. Heparin absetzen, Argatroban oder Danaparoid geben."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Antidot von unfraktioniertem Heparin",
+  "back": "Protamin."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Antidot und Maßnahme bei Blutung unter Phenprocoumon",
+  "back": "Vitamin K zusammen mit Prothrombinkomplexkonzentrat (PPSB)."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Typische Befunde der akuten Mesenterialischämie",
+  "back": "Starker Schmerz bei zunächst unauffälligem Bauch, Laktatanstieg spät. Diagnose mit CT-Angiografie, Therapie Revaskularisation."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Leitsymptome der Angina abdominalis",
+  "back": "Schmerzen nach dem Essen, Angst vor dem Essen und Gewichtsverlust bei mesenterialer Stenose."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Wagner-Stadien des diabetischen Fußes",
+  "back": "0 Risikofuß, 1 oberflächlich, 2 tief bis Sehne oder Kapsel, 3 Abszess oder Osteomyelitis, 4 Teilgangrän, 5 Gangrän des ganzen Fußes."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Was sagt das Stemmer-Zeichen aus?",
+  "back": "Eine nicht abhebbare Hautfalte über der zweiten Zehe weist auf ein Lymphödem hin."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Typische Ursache und Therapie der Thrombangiitis obliterans",
+  "back": "Entzündliche Gefäßerkrankung junger Raucher, Therapie ist konsequenter Rauchverzicht."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Gefahr des Popliteaaneurysmas",
+  "back": "Thrombembolie mit Verschluss von Unterschenkelarterien. Meist beidseits, daher die Gegenseite mituntersuchen."
+ },
+ {
+  "domain": "gefaesschirurgie",
+  "front": "Leitsymptome des Leriche-Syndroms",
+  "back": "Gesäß- und Oberschenkelclaudicatio, fehlende Leistenpulse und erektile Dysfunktion bei Verschluss der Aortengabel."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Stufen des WHO-Stufenschemas",
+  "back": "Stufe I: Nichtopioide (Paracetamol, Metamizol, NSAR). Stufe II: schwache Opioide (Tramadol, Tilidin/Naloxon). Stufe III: starke Opioide (Morphin, Oxycodon, Hydromorphon, Fentanyl). Koanalgetika und Begleitmedikation sind in jeder Stufe möglich."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Umrechnung oral zu intravenös bei Morphin",
+  "back": "Etwa 3:1. 30 mg orales Morphin entsprechen ungefähr 10 mg intravenösem Morphin."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Faustregel Morphin oral zu Oxycodon oral",
+  "back": "Etwa 2:1: 20 mg Morphin entsprechen etwa 10 mg Oxycodon."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Faustregel Tramadol zu Morphin oral",
+  "back": "Etwa 10:1: 100 mg Tramadol entsprechen etwa 10 mg orales Morphin."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Dosis der Bedarfsmedikation bei Durchbruchschmerz",
+  "back": "Ein Sechstel bis ein Zehntel der Tagesdosis, als schnell wirksames, unretardiertes Opioid."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Wechselintervall Fentanylpflaster",
+  "back": "Alle 72 Stunden. Fieber und Wärme erhöhen die Aufnahme und das Überdosierungsrisiko."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Prophylaxe unter Opioiden",
+  "back": "Ein Laxans, zum Beispiel Macrogol, ab Beginn der Opioidgabe. Gegen die Obstipation entsteht keine Toleranz."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Antidot bei Opioidüberdosierung",
+  "back": "Naloxon, in kleinen Schritten intravenös titriert, damit kein akutes Entzugssyndrom entsteht."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Opioid der Wahl bei schwerer Niereninsuffizienz",
+  "back": "Fentanyl, Buprenorphin oder Hydromorphon. Morphin ist wegen der Kumulation von Morphin-6-glucuronid ungünstig."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Typische schwere Nebenwirkung von Metamizol",
+  "back": "Agranulozytose, selten und unvorhersehbar. Bei Fieber oder Halsschmerzen sofort Blutbild kontrollieren."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Infusion von Metamizol",
+  "back": "Langsam als Kurzinfusion, da ein schneller Bolus zu Blutdruckabfall und Schock führen kann."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Antidot bei Paracetamolvergiftung",
+  "back": "Acetylcystein, das den Glutathionspeicher der Leber auffüllt. Es wird möglichst früh gegeben."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Risiken von NSAR",
+  "back": "Magenulkus und Blutung, Nierenschädigung, Wasserretention, erhöhtes kardiovaskuläres Risiko. Magenschutz mit Protonenpumpenhemmer bei Risikopatienten."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Koanalgetika bei neuropathischem Schmerz",
+  "back": "Gabapentin, Pregabalin, Amitriptylin, Duloxetin. Bei Trigeminusneuralgie ist Carbamazepin Mittel der ersten Wahl."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Typische Nebenwirkungen von Gabapentinoiden",
+  "back": "Schwindel, Sedierung und periphere Ödeme. Langsam aufdosieren und bei Niereninsuffizienz anpassen."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Anticholinerge Nebenwirkungen von Amitriptylin",
+  "back": "Mundtrockenheit, Obstipation, Harnverhalt und Tachykardie. Vorsicht bei Prostatahyperplasie und Glaukom."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Wirkung von Tapentadol",
+  "back": "Agonist am µ-Rezeptor und Hemmung der Noradrenalinwiederaufnahme. Es ist ein starkes Opioid."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Besonderheit von Buprenorphin",
+  "back": "Partieller µ-Agonist mit Obergrenze der Wirkung. Es kann die Wirkung reiner Agonisten abschwächen."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Serotoninsyndrom unter Tramadol",
+  "back": "Tramadol kann in Kombination mit SSRI Unruhe, Schwitzen, Tremor und Hyperreflexie auslösen."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Opioidinduzierte Hyperalgesie",
+  "back": "Zunehmender Schmerz trotz Dosissteigerung, oft mit Allodynie. Therapie: Dosis senken oder Opioid wechseln."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Dosisanpassung bei Opioidwechsel",
+  "back": "Die errechnete Äquivalenzdosis wird wegen unvollständiger Kreuztoleranz um 25 bis 50 Prozent gesenkt."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Therapie von Knochenmetastasenschmerz",
+  "back": "Opioid plus NSAR, Bisphosphonat oder Denosumab, lokale Strahlentherapie bei umschriebenem Schmerz."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Therapie bei erhöhtem Hirndruck durch Metastasen",
+  "back": "Dexamethason zur Rückbildung des perifokalen Ödems."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Maligne Darmobstruktion",
+  "back": "Butylscopolamin, Octreotid, Haloperidol und gegebenenfalls Dexamethason. Prokinetika sind bei kompletter Obstruktion kontraindiziert."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Rasselatmung des Sterbenden",
+  "back": "Butylscopolamin oder Glycopyrronium reduzieren die Sekretion. Absaugen belastet den Patienten, Angehörige werden aufgeklärt."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Dyspnoe in der Palliativsituation",
+  "back": "Niedrig dosiertes Opioid, bei Angst zusätzlich ein Benzodiazepin. Sauerstoff nur bei Hypoxämie."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Terminales Delir",
+  "back": "Haloperidol ist erste Wahl, bei Unruhe zusätzlich Midazolam. Benzodiazepine allein können das Delir verstärken."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Palliative Sedierung",
+  "back": "Gabe sedierender Medikamente zur Linderung nicht anders kontrollierbarer Symptome, Dosis nach Symptomlast, mit Einwilligung und Dokumentation."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Tötung auf Verlangen",
+  "back": "Nach § 216 StGB strafbar. Der Verzicht auf lebenserhaltende Maßnahmen nach Patientenwillen ist dagegen zulässig."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Patientenverfügung nach § 1827 BGB",
+  "back": "Schriftliche Festlegung eines Volljährigen. Sie bindet, wenn sie auf die aktuelle Lebens- und Behandlungssituation zutrifft."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Vorsorgevollmacht",
+  "back": "Benennt eine Vertrauensperson, die für den Patienten entscheiden darf, wenn dieser nicht einwilligungsfähig ist."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "SAPV nach § 37b SGB V",
+  "back": "Spezialisierte ambulante Palliativversorgung bei nicht heilbarer Erkrankung mit aufwendigem Versorgungsbedarf, auf ärztliche Verordnung."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Total Pain nach Cicely Saunders",
+  "back": "Schmerz hat körperliche, seelische, soziale und spirituelle Anteile, die gemeinsam behandelt werden."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Wirkdauer von unretardiertem Morphin",
+  "back": "Etwa vier Stunden. Es eignet sich für Titration und Bedarfsgaben, Retardformen wirken acht bis zwölf Stunden."
+ },
+ {
+  "domain": "schmerz_palliativ",
+  "front": "Gültigkeit eines BtM-Rezepts",
+  "back": "Sieben Tage nach dem Ausstellungstag, der Ausstellungstag zählt nicht mit. Es ist ein dreiteiliges Formular mit eigener Nummer."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Was bedeutet das ABCDE-Schema?",
+  "back": "Airway (Atemweg), Breathing (Atmung), Circulation (Kreislauf), Disability (Neurologie), Exposure (Entkleiden und Untersuchen)."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Kontraindikationen der systemischen Lyse beim Schlaganfall",
+  "back": "Intrakranielle Blutung, Blutdruck dauerhaft über 185/110 mmHg, Antikoagulation mit erhöhter INR, Operation oder Trauma in den letzten Wochen."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Alteplase-Dosis beim Schlaganfall",
+  "back": "0,9 mg pro kg, höchstens 90 mg, 10 Prozent als Bolus, der Rest über 60 Minuten."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Blutdruckgrenze vor Lyse",
+  "back": "Unter 185/110 mmHg vor, unter 180/105 mmHg während und nach der Lyse."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Erstmaßnahme bei Status epilepticus",
+  "back": "Benzodiazepin, zum Beispiel Lorazepam 0,1 mg pro kg (höchstens 4 mg) intravenös, dazu Blutzucker messen."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Zweite Stufe beim Status epilepticus",
+  "back": "Intravenöse Aufsättigung mit Levetiracetam, Valproat oder Phenytoin."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Hour-1-Bundle bei Sepsis",
+  "back": "Laktat messen, Blutkulturen abnehmen, Antibiotika geben, 30 ml pro kg Kristalloide bei Hypotonie, Vasopressor bei persistierender Hypotonie."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "qSOFA-Kriterien",
+  "back": "Atemfrequenz von 22 und mehr, systolischer Blutdruck von 100 mmHg und weniger, veränderte Bewusstseinslage."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Vasopressor der ersten Wahl bei septischem Schock",
+  "back": "Noradrenalin mit Ziel MAP von mindestens 65 mmHg."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Neutropenes Fieber, Definition",
+  "back": "Neutrophile unter 500 pro µl und Temperatur von 38,3 Grad einmalig oder 38,0 Grad über eine Stunde."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Therapie bei neutropenem Fieber",
+  "back": "Blutkulturen, dann innerhalb einer Stunde intravenöse Breitspektrumtherapie, zum Beispiel Piperacillin/Tazobactam."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Laborbild beim Tumorlysesyndrom",
+  "back": "Hyperkaliämie, Hyperphosphatämie, Hyperurikämie und Hypokalzämie."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Rasburicase bei Tumorlyse",
+  "back": "Senkt Harnsäure rasch, bei G6PD-Mangel kontraindiziert wegen Hämolyse."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Varizenblutung, Basistherapie",
+  "back": "Kreislauf stabilisieren, Terlipressin, Antibiotikaprophylaxe und Endoskopie mit Gummibandligatur innerhalb von 12 Stunden."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Rückfallebene bei nicht stillbarer Varizenblutung",
+  "back": "Ballontamponade (Sengstaken-Blakemore) als Überbrückung, danach TIPS erwägen."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Forrest-Klassifikation",
+  "back": "Ia spritzend, Ib sickernd, IIa Gefäßstumpf, IIb Koagel, IIc Hämatin, III Ulkusgrund sauber. Ia bis IIb werden endoskopisch behandelt."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Restriktive Transfusion bei GI-Blutung",
+  "back": "Erythrozyten bei Hb unter 7 g/dl, Zielbereich 7 bis 9 g/dl."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Charcot-Trias der Cholangitis",
+  "back": "Fieber, Ikterus und Schmerz im rechten Oberbauch, plus Hypotonie und Verwirrtheit ergibt die Reynolds-Pentade."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Therapie der akuten Cholangitis",
+  "back": "Antibiotika und zeitnahe Gallengangsdrainage per ERCP."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Mackler-Trias",
+  "back": "Erbrechen, Thoraxschmerz und Hautemphysem bei Ösophagusruptur (Boerhaave-Syndrom)."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Ischämietoleranz der Muskulatur",
+  "back": "Etwa 6 Stunden bei komplettem akuten Arterienverschluss."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Rupturiertes Bauchaortenaneurysma, Vorgehen",
+  "back": "Permissive Hypotonie, großlumige Zugänge, sofortiger Transport zur Operation oder endovaskulären Versorgung."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Meningitis, Dexamethason",
+  "back": "Vor oder mit der ersten Antibiotikagabe 10 mg Dexamethason alle 6 Stunden über 4 Tage."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Spontan bakterielle Peritonitis, Diagnose und Therapie",
+  "back": "Neutrophile im Aszites ab 250 pro µl, Ceftriaxon plus Albumin."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Naloxon bei Opioidüberdosierung",
+  "back": "In kleinen Schritten titrieren, Wirkdauer kürzer als die vieler Opioide, deshalb überwachen."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Antidot bei Dabigatran-Blutung",
+  "back": "Idarucizumab."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Antidot bei Heparin",
+  "back": "Protamin, etwa 1 mg pro 100 IE des kürzlich gegebenen Heparins."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Vorgehen bei Paracetamolintoxikation mit unbekanntem Einnahmezeitpunkt",
+  "back": "Paracetamol-Spiegel bestimmen, Acetylcystein sofort beginnen und nach Nomogramm oder Leberwerten entscheiden."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Anaphylaxie, Medikament der ersten Wahl",
+  "back": "Adrenalin 0,5 mg intramuskulär in den seitlichen Oberschenkel (Erwachsene)."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Hyperkaliämie mit EKG-Veränderung",
+  "back": "Calciumgluconat intravenös zur Membranstabilisierung, danach Insulin mit Glukose und Elimination."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "WHO-Stufenschema der Schmerztherapie",
+  "back": "Stufe 1 Nichtopioide, Stufe 2 schwache Opioide mit Nichtopioiden, Stufe 3 starke Opioide mit Nichtopioiden, jeweils mit Koanalgetika bei Bedarf."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Umrechnung orales Morphin zu oralem Oxycodon",
+  "back": "Etwa 2 zu 1, also 60 mg Morphin entsprechen etwa 30 mg Oxycodon."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Bedarfsdosis bei Durchbruchschmerz",
+  "back": "Ein Sechstel bis ein Zehntel der Tagesdosis eines schnell freisetzenden Opioids."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Opioid und Obstipation",
+  "back": "Gleichzeitig ein Laxans, zum Beispiel Macrogol, da keine Toleranz entsteht."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Opioid bei Niereninsuffizienz",
+  "back": "Hydromorphon oder Fentanyl, Morphin-6-Glucuronid kumuliert."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Maximale Paracetamol-Dosis",
+  "back": "4 g pro Tag beim Erwachsenen, bei Zirrhose oder Mangelernährung etwa 2 g."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Metamizol, wichtigste Nebenwirkung",
+  "back": "Agranulozytose, außerdem Blutdruckabfall bei schneller intravenöser Gabe."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "NSAR bei Zirrhose mit Aszites",
+  "back": "Meiden wegen Nierenversagen und Blutungsrisiko."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Dosisanpassung Pregabalin",
+  "back": "Bei Niereninsuffizienz Dosis reduzieren, da renale Ausscheidung."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Ceftriaxon und Niereninsuffizienz",
+  "back": "Duale Elimination renal und biliär, meist keine Dosisanpassung nötig."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Typische Nebenwirkungen der Aminoglykoside",
+  "back": "Nephrotoxizität und Ototoxizität, Talspiegel kontrollieren."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Fluorchinolone, Risiken",
+  "back": "Sehnenruptur, QT-Verlängerung, ZNS-Wirkungen, besonders im Alter und mit Steroiden."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Red-Man-Syndrom",
+  "back": "Histaminbedingte Reaktion bei zu schneller Vancomycin-Infusion, Vorbeugung durch Infusion über mindestens 60 Minuten."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Metronidazol und Alkohol",
+  "back": "Disulfiram-ähnliche Reaktion mit Flush und Übelkeit."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Linezolid und SSRI",
+  "back": "Gefahr eines Serotoninsyndroms durch MAO-Hemmung."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Cotrimoxazol und Phenprocoumon",
+  "back": "INR steigt, Blutungsrisiko, engmaschig kontrollieren."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Rifampicin und Interaktionen",
+  "back": "Starker Enzyminduktor, senkt Spiegel von Phenprocoumon, Immunsuppressiva und Antikonzeptiva."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "PPI und Clopidogrel",
+  "back": "Omeprazol hemmt CYP2C19, Pantoprazol bevorzugen."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Methylnaltrexon",
+  "back": "Peripherer Opioidantagonist gegen opioidinduzierte Obstipation, überwindet die Blut-Hirn-Schranke kaum."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Flumazenil",
+  "back": "Benzodiazepin-Antagonist, Wirkdauer kürzer als viele Benzodiazepine, Krampfgefahr."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Apixaban, Dosisreduktion bei Vorhofflimmern",
+  "back": "Zwei von drei: Alter ab 80, Gewicht bis 60 kg, Kreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Dabigatran und Niereninsuffizienz",
+  "back": "Unter 30 ml/min kontraindiziert, überwiegend renale Elimination."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "HIT Typ II",
+  "back": "Thrombozytenabfall um mehr als 50 Prozent nach 5 bis 14 Tagen, Heparin stoppen und Argatroban oder Danaparoid geben."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Valproat, Risiko",
+  "back": "Teratogenität, Hepatotoxizität, Pankreatitis, Thrombozytopenie."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Carbamazepin, Besonderheiten",
+  "back": "Enzyminduktion, Hyponatriämie, Exanthem, HLA-B*1502 bei asiatischer Herkunft."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Lamotrigin",
+  "back": "Langsam aufdosieren wegen Stevens-Johnson-Syndrom, besonders mit Valproat."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "BtM-Rezept, Gültigkeit und Teile",
+  "back": "Acht Tage gültig, dreiteilig, Teil III bleibt drei Jahre beim Arzt."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "5-R-Regel der Medikamentengabe",
+  "back": "Richtiger Patient, Arzneimittel, Dosis, Applikationsweg und Zeitpunkt."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "Medikationsplan nach § 31a SGB V",
+  "back": "Anspruch ab drei gleichzeitig verordneten Arzneimitteln."
+ },
+ {
+  "domain": "pharmakologie_therapiesicherheit",
+  "front": "CIRS",
+  "back": "Anonymes Meldesystem für Beinahefehler zum Lernen der Organisation."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Sonografisches Zeichen eines Gallensteins?",
+  "back": "Echoreicher Reflex mit dorsalem Schallschatten, lageabhängig beweglich."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Zeichen einer Zyste im Ultraschall?",
+  "back": "Echofrei, glatt begrenzt, mit dorsaler Schallverstärkung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Wandverdickung der Gallenblase: ab wann pathologisch?",
+  "back": "Über 3 mm, zum Beispiel bei Cholezystitis."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Grenze für ein Aortenaneurysma?",
+  "back": "Aortendurchmesser über 3 cm."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Wer erhält ein Aortenscreening in Deutschland?",
+  "back": "Männer ab 65 Jahren einmalig per Ultraschall."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Warum nüchtern zur Abdomensonografie?",
+  "back": "Gallenblase gefüllt halten und Darmluft vermindern, mindestens sechs Stunden."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Sonografische Zeichen der Appendizitis?",
+  "back": "Nicht komprimierbarer Appendix über 6 mm mit Schmerz unter dem Schallkopf."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Welche Aufnahme bei Perforationsverdacht und nicht stehfähigem Patienten?",
+  "back": "Abdomen in Linksseitenlage mit horizontalem Strahlengang."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Kontrastmittel bei Perforationsverdacht?",
+  "back": "Wasserlöslich, jodhaltig. Barium kann eine Peritonitis auslösen."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Erstes bildgebendes Verfahren beim Schlaganfall?",
+  "back": "Natives CT des Schädels zum Ausschluss einer Blutung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Aussehen einer frischen Hirnblutung im CT?",
+  "back": "Hyperdens."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Frühes MRT-Zeichen des Hirninfarkts?",
+  "back": "Diffusionsstörung in der DWI, schon nach Minuten sichtbar."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Wofür steht ASPECTS?",
+  "back": "CT-Score für frühe ischämische Veränderungen im Mediastromgebiet, maximal 10 Punkte."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Bildgebung vor Thrombektomie?",
+  "back": "CT-Angiografie zum Nachweis eines Verschlusses großer Gefäße."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Kompressionssonografie bei Venenthrombose: Kriterium?",
+  "back": "Fehlende Komprimierbarkeit der Vene."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Knöchel-Arm-Index: Normwert und Grenze?",
+  "back": "Normal 0,9 bis 1,3, unter 0,9 spricht für pAVK."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "NASCET: Bezugsgröße?",
+  "back": "Distaler, nicht stenosierter Durchmesser der Arteria carotis interna."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Risiko von jodhaltigem Kontrastmittel bei Niereninsuffizienz?",
+  "back": "Kontrastmittelinduzierte Nephropathie, Vorbeugung durch Hydratation und strenge Indikation."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Risiko von Gadolinium bei schwerer Niereninsuffizienz?",
+  "back": "Nephrogene systemische Fibrose, daher makrozyklische Chelate."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Wofür steht FDG-PET?",
+  "back": "Darstellung von Glukosestoffwechsel, nützlich bei Lymphomen, falsch positiv bei Entzündung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Abstandsquadratgesetz?",
+  "back": "Doppelter Abstand bedeutet ein Viertel der Dosisleistung."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Grenzwert beruflich Strahlenexponierter?",
+  "back": "20 mSv effektive Dosis pro Kalenderjahr."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Grenzwert für ungeborenes Kind ab Mitteilung?",
+  "back": "1 mSv bis zum Ende der Schwangerschaft."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Kontrollbereich: Dosis?",
+  "back": "Über 6 mSv effektive Dosis pro Jahr möglich."
+ },
+ {
+  "domain": "bildgebung_strahlenschutz",
+  "front": "Wer stellt die rechtfertigende Indikation?",
+  "back": "Ein Arzt mit Fachkunde im Strahlenschutz, nach Abwägung von Nutzen und Risiko."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Welche Strafnorm schützt das ärztliche Berufsgeheimnis?",
+  "back": "§ 203 StGB, Verletzung von Privatgeheimnissen, bis zu einem Jahr Freiheitsstrafe oder Geldstrafe."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Gilt die ärztliche Schweigepflicht nach dem Tod des Patienten?",
+  "back": "Ja, sie besteht postmortal fort, sofern keine Befugnis zur Offenbarung vorliegt."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Was erlaubt § 53 StPO dem Arzt?",
+  "back": "Das Zeugnisverweigerungsrecht als Berufsgeheimnisträger, solange keine Entbindung von der Schweigepflicht vorliegt."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Welche Regelung betrifft den Behandlungsvertrag?",
+  "back": "§§ 630a ff. BGB, eingeführt durch das Patientenrechtegesetz 2013."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Welcher Maßstab gilt für die Behandlung nach § 630a Abs. 2 BGB?",
+  "back": "Die zum Behandlungszeitpunkt bestehenden, allgemein anerkannten fachlichen Standards."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Was verlangt § 630c Abs. 3 BGB bei Leistungen ohne Kostenübernahme?",
+  "back": "Information über die voraussichtlichen Kosten in Textform vor der Behandlung."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wie lässt sich die Einwilligung widerrufen?",
+  "back": "Jederzeit und formlos nach § 630d Abs. 3 BGB."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wann ist eine Einwilligung wirksam?",
+  "back": "Wenn der Patient einwilligungsfähig ist und zuvor ordnungsgemäß nach § 630e BGB aufgeklärt wurde."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wann darf der Arzt auf die mutmaßliche Einwilligung zurückgreifen?",
+  "back": "Bei nicht einwilligungsfähigen Patienten und unaufschiebbaren Maßnahmen, wenn keine Entscheidung eingeholt werden kann."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Was gehört zum Inhalt der Aufklärung?",
+  "back": "Art, Umfang, Durchführung, Folgen, Risiken, Notwendigkeit, Dringlichkeit, Eignung, Erfolgsaussichten und Alternativen."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wer muss aufklären?",
+  "back": "Der Behandelnde oder eine Person mit der erforderlichen Ausbildung, mündlich und verständlich, rechtzeitig vor dem Eingriff."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Darf ein Patient auf Aufklärung verzichten?",
+  "back": "Ja, ausdrücklich nach § 630e Abs. 3 BGB. Der Verzicht sollte dokumentiert werden."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wie lange sind Patientenunterlagen aufzubewahren?",
+  "back": "Zehn Jahre nach Abschluss der Behandlung, für bestimmte Bereiche länger, etwa bei Strahlenanwendung."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Was regelt § 630g BGB?",
+  "back": "Das Recht des Patienten auf unverzügliche Einsicht in die Patientenakte, Abschriften gegen Kostenerstattung."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wer trägt die Beweislast für die Aufklärung?",
+  "back": "Der Behandelnde nach § 630h Abs. 2 BGB."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wirkung eines groben Behandlungsfehlers im Prozess",
+  "back": "Es wird vermutet, dass er die Verletzung verursacht hat (§ 630h Abs. 5 BGB)."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Was gilt bei fehlender Dokumentation einer Maßnahme?",
+  "back": "Es wird vermutet, dass die Maßnahme nicht getroffen wurde (§ 630h Abs. 3 BGB)."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Regelverjährung von Schadensersatzansprüchen",
+  "back": "Drei Jahre ab Ende des Jahres, in dem der Anspruch entstand und der Patient Kenntnis erlangte."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Welche Form hat eine Patientenverfügung nach § 1827 BGB?",
+  "back": "Schriftlich, durch einen einwilligungsfähigen Volljährigen, ohne Notar und ohne Arztunterschrift."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Notvertretungsrecht für Ehegatten",
+  "back": "§ 1358 BGB: gegenseitige Vertretung in der Gesundheitssorge für längstens sechs Monate."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wann braucht ein Betreuer eine gerichtliche Genehmigung bei ärztlichen Maßnahmen?",
+  "back": "Bei Lebensgefahr oder schwerem Schaden, wenn Betreuer und Arzt sich nicht einig sind (§ 1829 BGB)."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Freiheitsentziehende Maßnahmen bei nicht einwilligungsfähigen Patienten",
+  "back": "Sie brauchen die Einwilligung des Betreuers und die gerichtliche Genehmigung (§ 1831 BGB)."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Sichere Todeszeichen",
+  "back": "Totenflecken, Totenstarre, Fäulnis und mit dem Leben nicht vereinbare Verletzungen."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wann ist bei der Leichenschau die Polizei zu benachrichtigen?",
+  "back": "Bei nicht natürlicher oder ungeklärter Todesart."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Wer stellt den Hirntod fest?",
+  "back": "Zwei qualifizierte Ärzte unabhängig voneinander, die nicht an der Entnahme oder Übertragung beteiligt sind (§ 5 TPG)."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Welches Organspendemodell gilt in Deutschland?",
+  "back": "Die Entscheidungslösung. Die Widerspruchslösung wurde 2020 vom Bundestag abgelehnt."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Pflichtangaben auf dem BtM-Rezept",
+  "back": "Patientendaten, Arzneimittel mit Menge und Dosierung, Gebrauchsanweisung, Datum und eigenhändige Unterschrift sowie die Arztnummer."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Fortbildungspflicht der Vertragsärzte",
+  "back": "250 Punkte in fünf Jahren nach § 95d SGB V, sonst Honorarkürzung."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Schwellenwert der GOÄ für persönliche Leistungen",
+  "back": "2,3-facher Satz, höhere Sätze bis 3,5 nur mit schriftlicher Begründung."
+ },
+ {
+  "domain": "rechtsfragen_berufsausuebung",
+  "front": "Was erlaubt § 4 KKG bei Verdacht auf Kindeswohlgefährdung?",
+  "back": "Beratung, Gespräch mit den Eltern und bei fortbestehender Gefahr die Information des Jugendamts auch ohne Einwilligung."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wer führt das Approbationsverfahren in Niedersachsen?",
+  "back": "Der Niedersächsische Zweckverband zur Approbationserteilung (NiZzA) in Hannover."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Rolle der Ärztekammer Niedersachsen bei der Prüfung?",
+  "back": "Sie wirkt bei Organisation und Durchführung mit und lädt zum Termin ein."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wie viel kostet die Kenntnisprüfung laut Stand 2026?",
+  "back": "980 Euro, nach Aufforderung des NiZzA vorab zu überweisen."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Ladungsfrist zur Kenntnisprüfung?",
+  "back": "Spätestens fünf Kalendertage vor dem Termin nach § 37 ÄApprO."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wie oft kann die Prüfung wiederholt werden?",
+  "back": "Zweimal, jeweils als Ganzes."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Aufgabe der Kassenärztlichen Vereinigung?",
+  "back": "Sicherstellung der ambulanten vertragsärztlichen Versorgung und des Bereitschaftsdienstes."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Nummer des ärztlichen Bereitschaftsdienstes?",
+  "back": "116117, bei Lebensgefahr gilt 112."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Träger des Rettungsdienstes in Niedersachsen?",
+  "back": "Landkreise und kreisfreie Städte nach dem Niedersächsischen Rettungsdienstgesetz."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wer ordnet die Unterbringung nach NPsychKG an?",
+  "back": "Das Amtsgericht durch Beschluss, bei Gefahr im Verzug mit nachträglicher gerichtlicher Prüfung."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wer regelt die Weiterbildung zum Facharzt?",
+  "back": "Die Ärztekammer durch ihre Weiterbildungsordnung."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Gesetzliche Grundlage der Ärztekammer?",
+  "back": "Das Niedersächsische Kammergesetz für die Heilberufe (HKG)."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wer stellt den Krankenhausplan auf?",
+  "back": "Das Land über das zuständige Ministerium."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Wo melden Ärzte meldepflichtige Infektionen?",
+  "back": "Beim zuständigen Gesundheitsamt nach dem Infektionsschutzgesetz."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Berufsständische Altersversorgung der Ärzte?",
+  "back": "Die Ärzteversorgung Niedersachsen als Versorgungswerk."
+ },
+ {
+  "domain": "niedersachsen_recht_versorgung",
+  "front": "Dauer des Prüfungsgesprächs?",
+  "back": "60 bis 90 Minuten je Person in einer Gruppe von höchstens vier Antragstellenden."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Meldefrist nach Infektionsschutzgesetz",
+  "back": "Unverzüglich, spätestens innerhalb von 24 Stunden nach Kenntnis, an das zuständige Gesundheitsamt."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Wer meldet Krankheitsverdacht, wer den Erregernachweis?",
+  "back": "Der feststellende Arzt meldet Krankheitsverdacht und Erkrankung (§ 6), das Labor den Erregernachweis (§ 7)."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Meldepflicht bei Tuberkulose",
+  "back": "Erkrankung und Tod, auch ohne Erregernachweis, sowie Abbruch oder Verweigerung der Behandlung."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Fünf Momente der Händedesinfektion",
+  "back": "Vor Patientenkontakt, vor aseptischer Tätigkeit, nach Kontakt mit infektiösem Material, nach Patientenkontakt, nach Kontakt mit der Patientenumgebung."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Dauer der hygienischen Händedesinfektion",
+  "back": "30 Sekunden mit ausreichender Menge Desinfektionsmittel."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "KRINKO: Aufgabe",
+  "back": "Kommission beim Robert Koch-Institut, die Empfehlungen zur Prävention nosokomialer Infektionen erarbeitet."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Wann FFP2-Maske für das Personal?",
+  "back": "Bei aerogenen Erregern wie offener Lungentuberkulose, Masern und Windpocken."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Tröpfchenisolierung: Beispiele",
+  "back": "Influenza und Meningokokken mit chirurgischem Mund-Nasen-Schutz."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "MRSA-Sanierung",
+  "back": "Mupirocin-Nasensalbe, antiseptische Waschungen und Wäschewechsel über 5 Tage."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Sofortmaßnahmen bei Nadelstichverletzung",
+  "back": "Blutfluss fördern, spülen und desinfizieren, dann Meldung als Arbeitsunfall, Serologie bei Betroffenem und Indexpatient."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "HIV-PEP: Zeitfenster und Dauer",
+  "back": "So früh wie möglich, möglichst innerhalb von 2 Stunden, bis maximal 24 Stunden. Dauer 28 Tage."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Hepatitis B: Impferfolg bei Personal",
+  "back": "Anti-HBs von mindestens 100 IE/l vier bis acht Wochen nach der Grundimmunisierung."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Masernschutzgesetz",
+  "back": "Nachweis von Impfung oder Immunität für Personen in Gemeinschafts- und Gesundheitseinrichtungen, die nach 1970 geboren sind."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Tetanusauffrischung bei Erwachsenen",
+  "back": "Alle 10 Jahre, einmal mit Keuchhustenkomponente."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Pneumokokkenimpfung ab 60 Jahren",
+  "back": "Einmalig ein Konjugatimpfstoff nach STIKO."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "ZVK-Insertionsbundle",
+  "back": "Händedesinfektion, alkoholisches Chlorhexidin, steriler Kittel, Handschuhe, Haube, Mund-Nasen-Schutz, großes steriles Abdecktuch."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Perioperative Antibiotikaprophylaxe: Zeitpunkt",
+  "back": "Einzeldosis 30 bis 60 Minuten vor dem Hautschnitt."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Kritische Medizinprodukte",
+  "back": "Instrumente, die Haut oder Schleimhaut durchdringen, werden gereinigt, desinfiziert und sterilisiert."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Norovirus: Flächendesinfektion",
+  "back": "Mit viruzidem Mittel, da Alkohol unbehüllte Viren nur eingeschränkt erfasst."
+ },
+ {
+  "domain": "hygiene_infektionsschutzrecht",
+  "front": "Tätigkeitsverbot im Gesundheitswesen",
+  "back": "Das Infektionsschutzgesetz regelt Verbote bei bestimmten Erkrankungen oder Erregerausscheidung, über den Einzelfall entscheidet das Gesundheitsamt."
+ }
+]
